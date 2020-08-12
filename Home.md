@@ -4,7 +4,7 @@ As openLuup mimics the Vera firmware and the Ezlo firmware and devices are desig
 
 Please note that this 1.03 version is still an early version of the plug-in and the Ezlo Firmware and WebSocket API is also not stable yet. This can mean this plug-in may stop working or some devices will not operate as expected.
 
-* Release Notes
+* [Release Notes](https://github.com/reneboer/EzloBridge/wiki/Release-Notes)
 * Known Issues
 * Reporting Issues
 
