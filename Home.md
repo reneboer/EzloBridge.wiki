@@ -8,5 +8,5 @@ Read the settings page on how to configure the plugin for use.
 * [Settings](https://github.com/reneboer/EzloBridge/wiki/Settings)
 * [Release Notes](https://github.com/reneboer/EzloBridge/wiki/Release-Notes)
 * [Known Issues](https://github.com/reneboer/EzloBridge/wiki/Known-Issues)
-* Reporting Issues
+* [Reporting Issues](https://github.com/reneboer/EzloBridge/wiki/Reporting-Issues)
 
