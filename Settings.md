@@ -7,14 +7,17 @@ You install this plug-in from the AltUI App store. After installation you will s
 * Ezlo Hub IP Address : 
   the local IP address of your Ezlo controller. Use a static address for your controllers.
 
-* Ezlo Hub Serial : 
-  the serial number of the controller. You find this in the menu bar of the Vera App.
-
 * Ezlo Hub User ID : 
   the user ID used to log on to the Vera App.
 
+* Athenticated Access : 
+  Yes, if authentication to access hub is required. 
+
 * Ezlo Hub Password : 
-  the password for the user ID.
+  the password for the user ID. Only if authenticated access is Yes.
+
+* Ezlo Hub Serial : 
+  the serial number of the controller. You find this in the menu bar of the Vera App. Only if authenticated access is Yes.
 
 * House Mode Mirroring : 
   1. No Mirroring ; the House Mode is independent
